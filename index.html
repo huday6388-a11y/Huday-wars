@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#171b20">
+<title>HUDAY WARS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading"><div class="crest">HW</div><h1>HUDAY WARS</h1><p>Ortaçağ sınırlarında yeni bir hükümranlık doğuyor…</p><div class="loadbar"><i></i></div></div>
+<div id="game">
+  <div id="topbar">
+    <div class="brand">HUDAY <b>WARS</b></div>
+    <div class="stats">
+      <span>🪙 <b id="gold">180</b></span><span>🌲 <b id="wood">120</b></span>
+      <span>🪨 <b id="stone">90</b></span><span>⚔️ <b id="troops">5</b></span>
+    </div>
+  </div>
+  <div id="objective"><b id="phaseTitle">SINIR KÖYÜ</b><small id="objectiveText">Yerleşimini geliştir, asker topla ve düşman baskınını püskürt.</small></div>
+  <div id="toast"></div>
+  <div id="crosshair">+</div>
+  <div id="centerMessage"></div>
+  <div id="bottom">
+    <div id="healthBox"><span>CAN</span><div class="bar"><i id="healthFill"></i></div><b id="health">100</b></div>
+    <div id="actionPanel">
+      <button id="buildHouse">🏠 Ev <small>40🪵</small></button>
+      <button id="buildBarracks">🛡 Kışla <small>60🪵 30🪨</small></button>
+      <button id="recruit">⚔ Asker <small>35🪙</small></button>
+      <button id="startBattle" class="primary">⚔️ Baskını başlat</button>
+    </div>
+    <div id="help">WASD / Sol joystick: hareket · Fare / sağ ekran: bakış · Tıkla / Vur: kılıç</div>
+  </div>
+  <div id="mobileControls">
+    <div id="stickBase"><div id="stick"></div></div>
+    <button id="attackBtn">⚔<small>VUR</small></button>
+    <button id="interactBtn">E<small>ETKİLEŞ</small></button>
+    <div id="lookHint">Sağ tarafta sürükle: kamerayı döndür</div>
+  </div>
+  <div id="battleBanner">DÜŞMAN BASKINI</div>
+  <div id="endPanel" class="hidden"><h2 id="endTitle"></h2><p id="endText"></p><button id="continueBtn">Köye dön</button></div>
+  <div id="desktopHint">Başlamak için sahneye tıkla · ESC: menü odağı</div>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
